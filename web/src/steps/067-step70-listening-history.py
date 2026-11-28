@@ -1,0 +1,11 @@
+# 70 ── listening history + statistics (y70.js / y70.css): store.history (count, listened seconds, last played, title / artist / music director / album
+#        snapshots), counting rule 30 s or 50 %, Home "Listening" section with Most played / Recent / Least played / Listening time / Artist / Music director,
+#        Clear listening history also clears it. Needs: history key in store + KNOWN_USER_KEYS + mergeState
+rep("    favorites: [], playlists: [], recents: [], albumKind: {},", "    favorites: [], playlists: [], recents: [], albumKind: {}, history: {},")
+rep("const KNOWN_USER_KEYS = ['favorites', 'playlists', 'recents', 'settings', 'albumKind'];", "const KNOWN_USER_KEYS = ['favorites', 'playlists', 'recents', 'settings', 'albumKind', 'history'];")
+rep("    if (Array.isArray(o.recents)) store.recents = strs(o.recents).slice(0, 12);", "    if (Array.isArray(o.recents)) store.recents = strs(o.recents).slice(0, 12);\n    if (o.history && typeof o.history === 'object' && !Array.isArray(o.history)) { const h = {}; Object.keys(o.history).forEach(k => { const r = o.history[k]; if (r && typeof r === 'object') h[k] = { id: String(r.id || k), title: String(r.title || ''), artist: String(r.artist || ''), musicDirector: String(r.musicDirector || ''), album: String(r.album || ''), count: Math.max(0, +r.count || 0), totalSec: Math.max(0, +r.totalSec || 0), last: +r.last || 0 }; }); store.history = h; }")
+rep("case 'clearHistory': store.recents = [];", "case 'clearHistory': store.recents = []; store.history = {};")
+rep("  /* ----- SETTINGS ----- */\n  /* ----- settings helpers ----- */", read('features/history/listening-history.js') + "\n  /* ----- SETTINGS ----- */\n  /* ----- settings helpers ----- */")
+rep("      <div class=\"section-head\"><h2>${hq ? plural(songs.length, 'result') : 'All songs'}</h2>", "      ${hs ? '' : histHomeHTML()}\n      <div class=\"section-head\"><h2>${hq ? plural(songs.length, 'result') : 'All songs'}</h2>")
+rep("    mountVirtualLists(el);\n  }\n\n  /* ----- ALBUMS ----- */", "    mountVirtualLists(el);\n    histHomeBind(el);\n  }\n\n  /* ----- ALBUMS ----- */")
+rep("</head>", "<style id=\"yo-y70-css\">\n" + read('features/history/listening-history.css') + "</style>\n</head>")

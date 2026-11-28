@@ -1,0 +1,19 @@
+  /* ===== step 83: Loop / Sleep button, Search button, "already added" tag ===== */
+  #sleepBtn .loop-ico { display: grid; place-items: center; }
+  #sleepBtn .loop-ico svg { width: 22px; height: 22px; fill: currentColor; stroke: none; animation: none; }
+  #playerOverlay #extraActions > #sleepBtn:not(.timing) .sleep-ico, #playerOverlay #extraActions > #sleepBtn:not(.timing) .sleep-time { display: none !important; }
+  #playerOverlay #extraActions > #sleepBtn.timing .loop-ico { display: none !important; }
+  #sleepBtn .loop-ico, #sleepBtn .sleep-ico { animation: lsIn .28s ease both; }
+  @keyframes lsIn { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: none; } }
+  .extra-actions #plSearchBtn { width: min(66px, 17vw); border-radius: 18px; }
+  .extra-actions #plSearchBtn svg { width: 22px; height: 22px; }
+  #plSearchBtn, #queueFindBtn { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  .q-tag { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 9999px; background: var(--surface-3); color: var(--text-2); font: 800 .62rem Inter, system-ui, sans-serif; letter-spacing: .02em; vertical-align: 1px; white-space: nowrap; }
+  @media (prefers-reduced-motion: reduce) { #sleepBtn .loop-ico, #sleepBtn .sleep-ico { animation: none; } }
+  /* step 85: the player "+" > Add to playlist sub page looks like the playlist add screen: pill tabs (All / Added) and rounded rows with a rounded-square check */
+  #plList .pl-tabs { padding: 2px 0 8px; }
+  #plList .pl-row { border-radius: 1.25rem; background: var(--d-surface, #1d1f1d); min-height: 56px; }
+  #plList .pl-row .pl-chk { border-radius: 9px; width: 26px; height: 26px; }
+  /* step 86: the queue trash button (clear queue, keeps the current song) has no red hover / pressed colour */
+  #queueClearBtn:hover, #queueClearBtn:active, #queueClearBtn:focus-visible { background: var(--ctl, #434743) !important; color: var(--text-2, #c1c0b5) !important; }
+  #queueClearBtn:active { transform: scale(.92); }

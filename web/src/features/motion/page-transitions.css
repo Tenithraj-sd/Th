@@ -1,0 +1,16 @@
+  /* ===== step 88: page transitions ===== */
+  .pt-ghost { position: absolute; transform: translate3d(0,0,0); overflow: hidden; pointer-events: none; background: var(--d-bg, #121212); will-change: transform; }
+    .pt-dim { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; z-index: 5; }
+  .page-content { position: relative; }
+  .pager-track, .pt-ghost { backface-visibility: hidden; contain: layout paint; }
+  .pt-ghost > .page-content { padding-top: .75rem; }
+  /* main tab swipe: same curve as every other surface (duration stays 340 ms because the wrap-around timers use it) */
+  .pager-track { transition: transform .34s cubic-bezier(0.32, 0.72, 0, 1); }
+  /* settings side pages: longer, softer slide with a shadow edge */
+  .set-side { transition: transform .4s cubic-bezier(0.32, 0.72, 0, 1), visibility 0s .4s, box-shadow .4s ease; }
+  .set-side.open { transition: transform .4s cubic-bezier(0.32, 0.72, 0, 1), box-shadow .4s ease; box-shadow: -16px 0 32px rgba(0,0,0,.45); }
+  .set-side-body.sw-f { animation: yoSideF .4s cubic-bezier(0.32, 0.72, 0, 1); }
+  .set-side-body.sw-b { animation: yoSideB .4s cubic-bezier(0.32, 0.72, 0, 1); }
+  @keyframes yoSideF { from { opacity: 0; transform: translateX(44px); } to { opacity: 1; transform: none; } }
+  @keyframes yoSideB { from { opacity: 0; transform: translateX(-44px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .pager-track, .set-side, .set-side.open { transition-duration: .01s; } }

@@ -1,0 +1,32 @@
+  /* ===== step 74: player button row, done properly =====
+     One colour for every button in the row. Prev / Next = vertical rounded rectangles, Play / Pause = big rounded square (never changes shape),
+     volume + lyrics toggles = rounded squares. All centred on one horizontal axis, fixed row height, nothing animates size / shape / position. */
+  #playerOverlay { --pb: min(58px, 14.6vw); --pk-w: min(56px, 14vw); --pk-h: 80px; --pp: min(88px, 22vw); --pk-r: 20px; --pp-r: 28px; --pb-r: 18px; }
+  #playerOverlay #mainControls {
+    display: grid !important; grid-template-columns: var(--pb) var(--pk-w) var(--pp) var(--pk-w) var(--pb) !important;
+    justify-content: space-between !important; align-items: center !important; gap: 0 !important;
+    height: calc(var(--pp) + 6px) !important; min-height: calc(var(--pp) + 6px) !important; box-sizing: border-box !important; padding: 0 18px !important;
+  }
+  #playerOverlay #mainControls > button, #playerOverlay #extraActions > button {
+    background: var(--btn, #434743) !important; color: var(--on-btn, #bcbaa6) !important; border: 0 !important; box-shadow: none !important; outline: 0;
+  }
+  #playerOverlay #mainControls > button:active, #playerOverlay #extraActions > button:active { background: #5C605C !important; }
+  #playerOverlay #mainControls > button.pressed, #playerOverlay #mainControls > button.active-vol, #playerOverlay #mainControls > button.playing,
+  #playerOverlay #mainControls > button:hover { background: var(--btn, #434743) !important; color: var(--on-btn, #bcbaa6) !important; border: 0 !important; }
+  #playerOverlay #mainControls > button svg { color: var(--on-btn, #bcbaa6) !important; }
+  #playerOverlay #mainControls > #prevBtn, #playerOverlay #mainControls > #nextBtn {
+    width: var(--pk-w) !important; min-width: var(--pk-w) !important; max-width: var(--pk-w) !important;
+    height: var(--pk-h) !important; min-height: var(--pk-h) !important; max-height: var(--pk-h) !important; aspect-ratio: auto !important; border-radius: var(--pk-r) !important;
+  }
+  #playerOverlay #mainControls > #playBtn, #playerOverlay #mainControls > #playBtn.playing {
+    width: var(--pp) !important; min-width: var(--pp) !important; max-width: var(--pp) !important;
+    height: var(--pp) !important; min-height: var(--pp) !important; max-height: var(--pp) !important; aspect-ratio: 1 / 1 !important; border-radius: var(--pp-r) !important;
+  }
+  #playerOverlay #mainControls > #playBtn svg, #playerOverlay #mainControls > #playBtn.playing svg { width: 38px !important; height: 38px !important; margin: 0 !important; }
+  #playerOverlay #mainControls > #prevBtn svg, #playerOverlay #mainControls > #nextBtn svg { width: 28px !important; height: 28px !important; }
+  #playerOverlay #mainControls > #volBtn, #playerOverlay #mainControls > #roundToggle, #playerOverlay #extraActions > button { border-radius: var(--pb-r) !important; }
+  @media (max-height: 680px) { #playerOverlay { --pk-h: 66px; --pp: min(72px, 20vw); --pk-r: 18px; --pp-r: 24px; } #playerOverlay #mainControls > #playBtn svg { width: 32px !important; height: 32px !important; } }
+  /* Play / Pause: Stone (#949191) with a dark (#121412) icon, same in every state */
+  #playerOverlay #mainControls > #playBtn, #playerOverlay #mainControls > #playBtn.playing,
+  #playerOverlay #mainControls > #playBtn:hover { background: var(--hi, #949191) !important; color: var(--on-hi, #121412) !important; }
+  #playerOverlay #mainControls > #playBtn svg { color: var(--on-hi, #121412) !important; }

@@ -1,0 +1,11 @@
+# 71 ── (a) Most Played playlist: pinned automatic card on Playlists + page (view.playlist === 'most') from store.history (y71.js)
+#        (b) uncompleted track recovery cache: store.recovery (max 15, 7 days, saved on pause / track change / hide / pagehide / 10 s timer), Home "Continue listening"
+rep("    favorites: [], playlists: [], recents: [], albumKind: {}, history: {},", "    favorites: [], playlists: [], recents: [], albumKind: {}, history: {}, recovery: [],")
+rep("'albumKind', 'history'];", "'albumKind', 'history', 'recovery'];")
+rep("    if (Array.isArray(o.recents)) store.recents = strs(o.recents).slice(0, 12);\n", "    if (Array.isArray(o.recents)) store.recents = strs(o.recents).slice(0, 12);\n    if (Array.isArray(o.recovery)) store.recovery = o.recovery.filter(r => r && typeof r.id === 'string' && Date.now() - (+r.t || 0) < 7 * 864e5).slice(0, 15).map(r => ({ id: r.id, title: String(r.title || ''), artist: String(r.artist || ''), album: String(r.album || ''), pos: Math.max(0, +r.pos || 0), dur: Math.max(0, +r.dur || 0), t: +r.t || 0 }));\n")
+rep("store.recents = []; store.history = {};", "store.recents = []; store.history = {}; store.recovery = [];")
+rep("        <div><div class=\"playlist-name ellipsis\">Favorites</div><div class=\"playlist-meta\">${plural(n, 'song')}</div></div>\n      </button>`; };", "        <div><div class=\"playlist-name ellipsis\">Favorites</div><div class=\"playlist-meta\">${plural(n, 'song')}</div></div>\n      </button>${mostCardHTML()}`; };")
+rep("  /* ----- SETTINGS ----- */\n  /* ----- settings helpers ----- */", read('features/recovery/most-played-and-recovery.js') + "\n  /* ----- SETTINGS ----- */\n  /* ----- settings helpers ----- */")
+rep("${hs ? '' : histHomeHTML()}", "${hs ? '' : recHomeHTML() + histHomeHTML()}")
+rep("    histHomeBind(el);\n  }\n\n  /* ----- ALBUMS ----- */", "    histHomeBind(el); recHomeBind(el);\n  }\n\n  /* ----- ALBUMS ----- */")
+rep("</head>", "<style id=\"yo-y71-css\">\n" + read('features/recovery/most-played-and-recovery.css') + "</style>\n</head>")

@@ -1,0 +1,23 @@
+
+  /* ===== step 69b: playlist Search & Add (the + button is .ss-filter, styled by the filter button rules) ===== */
+  .pa-box { display: flex; flex-direction: column; gap: 8px; padding-bottom: 130px; }
+  .pa-hint { padding: 4px 4px 6px; font: 600 .78rem Inter, system-ui, sans-serif; color: var(--d-text-sub, #9a9a9a); }
+  .pa-row { display: flex; align-items: center; gap: 12px; padding: .55rem .7rem .55rem .55rem; border-radius: 1.25rem; background: var(--d-surface, #1d1f1d); }
+  .pa-row .song-thumb { flex: none; }
+  .pa-row .song-info { flex: 1; min-width: 0; }
+  .pa-add { flex: none; width: 44px; height: 44px; border-radius: 16px; display: grid; place-items: center; background: var(--btn, #434743); color: var(--on-btn, #bcbaa6); -webkit-tap-highlight-color: transparent; transition: background-color .2s ease, color .2s ease; }
+  .pa-add svg { width: 22px; height: 22px; display: block; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .pa-add.on { background: var(--play, #bcbaa6); color: var(--on-play, #121412); }
+  .pa-add:active { background: #5C605C; }
+  .pa-none { padding: 1.5rem 0; text-align: center; color: var(--d-text-sub, #9a9a9a); font: 600 .9rem Inter, system-ui, sans-serif; }
+  .detail.pa-mode .song-list { display: none; }
+  /* playlist pages: Play this / Queue this / rename / delete = icon-only rounded squares (same size + radius as the player buttons) */
+  #playlistList .action-row.pl-iconrow { display: flex; gap: 12px; align-items: center; }
+  #playlistList .action-row.pl-iconrow > button { flex: none !important; width: 56px !important; height: 56px !important; min-width: 56px !important; padding: 0 !important; margin: 0 !important; border-radius: 16px !important; display: grid !important; place-items: center !important; transform: none !important; }
+  #playlistList .action-row.pl-iconrow > button svg { width: 26px !important; height: 26px !important; margin: 0 !important; display: block; }
+  #playlistList .action-row.pl-iconrow > button svg:not([fill="currentColor"]) { fill: none; stroke: currentColor; stroke-width: 2.3; stroke-linecap: round; stroke-linejoin: round; }
+  #playlistList .action-row.pl-iconrow > button:active { transform: none !important; opacity: .85; }
+  /* playlist pages: the + sits at the right, centred above the nav button (not the Filter button position) */
+  .phone[data-fpos] .subsearch.pl-add-row:not(.open) { justify-content: flex-end; }
+  .phone[data-fpos] .subsearch.pl-add-row:not(.open) .ss-pladd { margin-left: 0; margin-right: calc((var(--mini-search) - 52px) / 2); }
+  .pa-row { cursor: pointer; -webkit-tap-highlight-color: transparent; }

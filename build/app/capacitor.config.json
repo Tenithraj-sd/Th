@@ -1,0 +1,6 @@
+{
+  "appId": "org.yo.music",
+  "appName": "yo",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}

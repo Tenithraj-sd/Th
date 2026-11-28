@@ -1,0 +1,6 @@
+  /* ===== step 82: add albums to a playlist ===== */
+  .pa-tabs { display: flex; gap: 8px; padding: 2px 0 6px; }
+  .pa-tab { flex: 1; height: 42px; border-radius: 14px; display: flex; align-items: center; justify-content: center; background: var(--btn, #434743); color: var(--on-btn, #bcbaa6); font: 800 .84rem Inter, system-ui, sans-serif; -webkit-tap-highlight-color: transparent; transition: background-color .2s ease, color .2s ease; }
+  .pa-tab em { font-style: normal; font-weight: 700; opacity: .7; margin-left: 6px; }
+  .pa-tab.on { background: var(--play, #bcbaa6); color: var(--on-play, #121412); }
+  #albAddPl svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }

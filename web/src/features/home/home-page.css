@@ -1,0 +1,15 @@
+  /* ===== step 73: Home redesign ===== */
+  .home-head { padding: .25rem .5rem .9rem; }
+  .hm-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 2px 0 20px; }
+  .hm-card { display: flex; flex-direction: column; align-items: flex-start; gap: 14px; min-width: 0; padding: 14px; border-radius: 20px; background: var(--d-surface, #1d1f1d); color: var(--d-text, #e4e2e6); text-align: left; }
+  .hm-card:active { background: var(--d-surface-3, #2a2d2a); }
+  .hm-ico { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--btn, #434743); color: var(--on-btn, #bcbaa6); }
+  .hm-ico svg { width: 22px; height: 22px; }
+  .hm-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; width: 100%; }
+  .hm-k { font: 700 .68rem Inter, system-ui, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: var(--d-text-sub, #9a9a9a); }
+  .hm-n { font: 800 1.05rem Inter, system-ui, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hm-m { font: 500 .72rem Inter, system-ui, sans-serif; color: var(--d-text-sub, #9a9a9a); }
+  .hm-head { margin-bottom: 6px; }
+  .hm-filters { display: flex; gap: 8px; padding: 2px 0 12px; }
+  .hm-chip { flex: none; height: 36px; padding: 0 .95rem; border-radius: 12px; background: var(--d-surface, #1d1f1d); color: var(--d-text-sub, #9a9a9a); font: 700 .8rem Inter, system-ui, sans-serif; white-space: nowrap; }
+  .hm-chip.on { background: var(--play, #bcbaa6); color: var(--on-play, #121412); }

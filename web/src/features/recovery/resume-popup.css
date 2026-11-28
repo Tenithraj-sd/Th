@@ -1,0 +1,11 @@
+  /* ===== step 72: Resume pop-up (player page, over the art card, above the play button) ===== */
+  .rs-pop { position: absolute; left: 50%; bottom: 14px; z-index: 40; transform: translate(-50%, 10px); opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; touch-action: manipulation; }
+  .rs-pop.show { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+  .rs-btn { position: relative; overflow: hidden; display: flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px; border-radius: 16px; background: #2e2e2e; color: #fff; font: 700 .95rem Inter, system-ui, sans-serif; box-shadow: 0 6px 18px rgba(0,0,0,.5); white-space: nowrap; }
+  .rs-fill { position: absolute; inset: 0; background: var(--on-btn, #bcbaa6); opacity: .55; transform: scaleX(0); transform-origin: left center; }
+  .rs-pop.show .rs-fill { animation: rsFill var(--rs-ms, 6000ms) linear forwards; }
+  @keyframes rsFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  .rs-ic { position: relative; width: 18px; height: 18px; flex: none; }
+  .rs-tx, .rs-ts { position: relative; }
+  .rs-ts { font-weight: 600; opacity: .8; font-variant-numeric: tabular-nums; }
+  .rs-btn:active { filter: brightness(1.12); }
