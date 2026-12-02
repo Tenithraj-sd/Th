@@ -1,8 +1,0 @@
-# 6 ── virtual lists + confirmations + trash (UI block goes right before openSongSheet)
-rep("  function openSongSheet(s, plId) {", ui + "\n  function openSongSheet(s, plId) {")
-rep("<div class=\"song-list\">${songs.map(s => songRowHTML(s)).join('')}</div>`;", "<div class=\"song-list\">${songRowsHTML(songs)}</div>`;")
-rep("if (s) playSong(s); }));\n    bindSongs(el, s => playSong(s));\n  }", "if (s) playSong(s); }));\n    bindSongs(el, s => playSong(s));\n    mountVirtualLists(el);\n  }")
-rep("${c.songs.length ? c.songs.map((s, i) => songRowHTML(s, { num: c.numbered ? i + 1 : null })).join('')", "${c.songs.length ? songRowsHTML(c.songs, { numbered: c.numbered })")
-rep("    bindSongs(el, s => playCollection(c.songs, false, s), c.plId);\n  }", "    bindSongs(el, s => playCollection(c.songs, false, s), c.plId);\n    mountVirtualLists(el, c.plId);\n  }")
-rep("${afMatches.length ? afMatches.map(s => songRowHTML(s)).join('')", "${afMatches.length ? songRowsHTML(afMatches)")
-rep("    if (f.sel.size) bindSongs(el, s => playCollection(afMatches, false, s));", "    if (f.sel.size) { bindSongs(el, s => playCollection(afMatches, false, s)); mountVirtualLists(el); }")

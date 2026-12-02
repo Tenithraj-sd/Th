@@ -1,532 +1,0 @@
-=== yo build  2026-11-28 06:10:12  mode=debug  appId=org.yo.music ===
-
-[1/9] Checking the tools
-  no JDK 17 found (default java: 25). Running ./setup-linux.sh to install it (needs sudo)...
-
-== What is installed
-  JDK 17        : MISSING
-  Node >= 18    : v24.22.2
-  Android SDK   : /home/codespace/Android/Sdk  (cmdline-tools MISSING)
-  SDK packages  : MISSING
-  SDK licenses  : NOT accepted
-
-== Base tools (curl, unzip, xz)
-  present
-
-== JDK 17
-Reading package lists...
-Building dependency tree...
-Reading state information...
-The following additional packages will be installed:
-  alsa-topology-conf alsa-ucm-conf ca-certificates ca-certificates-java
-  java-common libasound2-data libasound2t64 libavahi-client3
-  libavahi-common-data libavahi-common3 libcups2t64 liblcms2-2 libpcsclite1
-  openjdk-17-jre-headless
-Suggested packages:
-  default-jre alsa-utils libasound2-plugins cups-common liblcms2-utils pcscd
-  openjdk-17-demo openjdk-17-source libnss-mdns fonts-dejavu-extra
-  fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei
-  | fonts-wqy-zenhei fonts-indic
-The following NEW packages will be installed:
-  alsa-topology-conf alsa-ucm-conf ca-certificates-java java-common
-  libasound2-data libasound2t64 libavahi-client3 libavahi-common-data
-  libavahi-common3 libcups2t64 liblcms2-2 libpcsclite1 openjdk-17-jdk-headless
-  openjdk-17-jre-headless
-The following packages will be upgraded:
-  ca-certificates
-1 upgraded, 14 newly installed, 0 to remove and 66 not upgraded.
-Need to get 121 MB of archives.
-After this operation, 277 MB of additional disk space will be used.
-Get:1 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates all 20260816ubuntu0.24.04.2 [140 kB]
-Get:2 http://archive.ubuntu.com/ubuntu noble/main amd64 alsa-topology-conf all 1.2.5.1-2 [15.5 kB]
-Get:3 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2-data all 1.2.11-1ubuntu0.5 [21.6 kB]
-Get:4 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libasound2t64 amd64 1.2.11-1ubuntu0.5 [400 kB]
-Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 alsa-ucm-conf all 1.2.10-1ubuntu5.16 [70.4 kB]
-Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 ca-certificates-java all 20240118ubuntu0.24.04.2 [12.4 kB]
-Get:7 http://archive.ubuntu.com/ubuntu noble/main amd64 java-common all 0.75+exp1 [6798 B]
-Get:8 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-common-data amd64 0.8-13ubuntu6.2 [30.1 kB]
-Get:9 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-common3 amd64 0.8-13ubuntu6.2 [23.4 kB]
-Get:10 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libavahi-client3 amd64 0.8-13ubuntu6.2 [26.8 kB]
-Get:11 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libcups2t64 amd64 2.4.7-1.2ubuntu7.14 [274 kB]
-Get:12 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 liblcms2-2 amd64 2.14-2ubuntu0.1 [161 kB]
-Get:13 http://archive.ubuntu.com/ubuntu noble/main amd64 libpcsclite1 amd64 2.0.3-1build1 [21.4 kB]
-Get:14 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openjdk-17-jre-headless amd64 17.0.21.1+2-1~24.04.1 [48.2 MB]
-Get:15 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 openjdk-17-jdk-headless amd64 17.0.21.1+2-1~24.04.1 [71.7 MB]
-Preconfiguring packages ...
-Fetched 121 MB in 7s (16.5 MB/s)
-(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 46452 files and directories currently installed.)
-Preparing to unpack .../00-ca-certificates_20260816ubuntu0.24.04.2_all.deb ...
-Unpacking ca-certificates (20260816ubuntu0.24.04.2) over (20260816ubuntu0.24.04.1) ...
-Selecting previously unselected package alsa-topology-conf.
-Preparing to unpack .../01-alsa-topology-conf_1.2.5.1-2_all.deb ...
-Unpacking alsa-topology-conf (1.2.5.1-2) ...
-Selecting previously unselected package libasound2-data.
-Preparing to unpack .../02-libasound2-data_1.2.11-1ubuntu0.5_all.deb ...
-Unpacking libasound2-data (1.2.11-1ubuntu0.5) ...
-Selecting previously unselected package libasound2t64:amd64.
-Preparing to unpack .../03-libasound2t64_1.2.11-1ubuntu0.5_amd64.deb ...
-Unpacking libasound2t64:amd64 (1.2.11-1ubuntu0.5) ...
-Selecting previously unselected package alsa-ucm-conf.
-Preparing to unpack .../04-alsa-ucm-conf_1.2.10-1ubuntu5.16_all.deb ...
-Unpacking alsa-ucm-conf (1.2.10-1ubuntu5.16) ...
-Selecting previously unselected package ca-certificates-java.
-Preparing to unpack .../05-ca-certificates-java_20240118ubuntu0.24.04.2_all.deb ...
-Unpacking ca-certificates-java (20240118ubuntu0.24.04.2) ...
-Selecting previously unselected package java-common.
-Preparing to unpack .../06-java-common_0.75+exp1_all.deb ...
-Unpacking java-common (0.75+exp1) ...
-Selecting previously unselected package libavahi-common-data:amd64.
-Preparing to unpack .../07-libavahi-common-data_0.8-13ubuntu6.2_amd64.deb ...
-Unpacking libavahi-common-data:amd64 (0.8-13ubuntu6.2) ...
-Selecting previously unselected package libavahi-common3:amd64.
-Preparing to unpack .../08-libavahi-common3_0.8-13ubuntu6.2_amd64.deb ...
-Unpacking libavahi-common3:amd64 (0.8-13ubuntu6.2) ...
-Selecting previously unselected package libavahi-client3:amd64.
-Preparing to unpack .../09-libavahi-client3_0.8-13ubuntu6.2_amd64.deb ...
-Unpacking libavahi-client3:amd64 (0.8-13ubuntu6.2) ...
-Selecting previously unselected package libcups2t64:amd64.
-Preparing to unpack .../10-libcups2t64_2.4.7-1.2ubuntu7.14_amd64.deb ...
-Unpacking libcups2t64:amd64 (2.4.7-1.2ubuntu7.14) ...
-Selecting previously unselected package liblcms2-2:amd64.
-Preparing to unpack .../11-liblcms2-2_2.14-2ubuntu0.1_amd64.deb ...
-Unpacking liblcms2-2:amd64 (2.14-2ubuntu0.1) ...
-Selecting previously unselected package libpcsclite1:amd64.
-Preparing to unpack .../12-libpcsclite1_2.0.3-1build1_amd64.deb ...
-Unpacking libpcsclite1:amd64 (2.0.3-1build1) ...
-Selecting previously unselected package openjdk-17-jre-headless:amd64.
-Preparing to unpack .../13-openjdk-17-jre-headless_17.0.21.1+2-1~24.04.1_amd64.deb ...
-Unpacking openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~24.04.1) ...
-Selecting previously unselected package openjdk-17-jdk-headless:amd64.
-Preparing to unpack .../14-openjdk-17-jdk-headless_17.0.21.1+2-1~24.04.1_amd64.deb ...
-Unpacking openjdk-17-jdk-headless:amd64 (17.0.21.1+2-1~24.04.1) ...
-Setting up liblcms2-2:amd64 (2.14-2ubuntu0.1) ...
-Setting up java-common (0.75+exp1) ...
-Setting up libasound2-data (1.2.11-1ubuntu0.5) ...
-Setting up ca-certificates (20260816ubuntu0.24.04.2) ...
-Updating certificates in /etc/ssl/certs...
-0 added, 0 removed; done.
-Running hooks in /etc/ca-certificates/update.d...
-done.
-Setting up libasound2t64:amd64 (1.2.11-1ubuntu0.5) ...
-Setting up libavahi-common-data:amd64 (0.8-13ubuntu6.2) ...
-Setting up libpcsclite1:amd64 (2.0.3-1build1) ...
-Setting up alsa-topology-conf (1.2.5.1-2) ...
-Setting up ca-certificates-java (20240118ubuntu0.24.04.2) ...
-No JRE found. Skipping Java certificates setup.
-Setting up alsa-ucm-conf (1.2.10-1ubuntu5.16) ...
-Setting up libavahi-common3:amd64 (0.8-13ubuntu6.2) ...
-Setting up openjdk-17-jre-headless:amd64 (17.0.21.1+2-1~24.04.1) ...
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/java to provide /usr/bin/java (java) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
-Setting up libavahi-client3:amd64 (0.8-13ubuntu6.2) ...
-Setting up libcups2t64:amd64 (2.4.7-1.2ubuntu7.14) ...
-Processing triggers for libc-bin (2.39-0ubuntu8.9) ...
-Processing triggers for man-db (2.12.0-4build2) ...
-Processing triggers for ca-certificates-java (20240118ubuntu0.24.04.2) ...
-Adding debian:ACCVRAIZ1.pem
-Adding debian:AC_RAIZ_FNMT-RCM.pem
-Adding debian:AC_RAIZ_FNMT-RCM_SERVIDORES_SEGUROS.pem
-Adding debian:ANF_Secure_Server_Root_CA.pem
-Adding debian:Actalis_Authentication_Root_CA.pem
-Adding debian:Amazon_Root_CA_1.pem
-Adding debian:Amazon_Root_CA_2.pem
-Adding debian:Amazon_Root_CA_3.pem
-Adding debian:Amazon_Root_CA_4.pem
-Adding debian:Atos_TrustedRoot_Root_CA_ECC_TLS_2021.pem
-Adding debian:Atos_TrustedRoot_Root_CA_RSA_TLS_2021.pem
-Adding debian:Autoridad_de_Certificacion_Firmaprofesional_CIF_A62634068.pem
-Adding debian:BJCA_Global_Root_CA1.pem
-Adding debian:BJCA_Global_Root_CA2.pem
-Adding debian:Buypass_Class_2_Root_CA.pem
-Adding debian:Buypass_Class_3_Root_CA.pem
-Adding debian:CA_Disig_Root_R2.pem
-Adding debian:CFCA_EV_ROOT.pem
-Adding debian:COMODO_ECC_Certification_Authority.pem
-Adding debian:COMODO_RSA_Certification_Authority.pem
-Adding debian:Certainly_Root_E1.pem
-Adding debian:Certainly_Root_R1.pem
-Adding debian:Certigna_Root_CA.pem
-Adding debian:Certum_EC-384_CA.pem
-Adding debian:Certum_Trusted_Network_CA.pem
-Adding debian:Certum_Trusted_Network_CA_2.pem
-Adding debian:Certum_Trusted_Root_CA.pem
-Adding debian:D-TRUST_BR_Root_CA_1_2020.pem
-Adding debian:D-TRUST_BR_Root_CA_2_2023.pem
-Adding debian:D-TRUST_EV_Root_CA_1_2020.pem
-Adding debian:D-TRUST_EV_Root_CA_2_2023.pem
-Adding debian:D-TRUST_Root_Class_3_CA_2_2009.pem
-Adding debian:D-TRUST_Root_Class_3_CA_2_EV_2009.pem
-Adding debian:DigiCert_Assured_ID_Root_G2.pem
-Adding debian:DigiCert_Assured_ID_Root_G3.pem
-Adding debian:DigiCert_Global_Root_G2.pem
-Adding debian:DigiCert_Global_Root_G3.pem
-Adding debian:DigiCert_TLS_ECC_P384_Root_G5.pem
-Adding debian:DigiCert_TLS_RSA4096_Root_G5.pem
-Adding debian:DigiCert_Trusted_Root_G4.pem
-Adding debian:GDCA_TrustAUTH_R5_ROOT.pem
-Adding debian:GTS_Root_R1.pem
-Adding debian:GTS_Root_R3.pem
-Adding debian:GTS_Root_R4.pem
-Adding debian:GlobalSign_ECC_Root_CA_-_R4.pem
-Adding debian:GlobalSign_ECC_Root_CA_-_R5.pem
-Adding debian:GlobalSign_Root_CA_-_R3.pem
-Adding debian:GlobalSign_Root_CA_-_R6.pem
-Adding debian:GlobalSign_Root_E46.pem
-Adding debian:GlobalSign_Root_R46.pem
-Adding debian:Go_Daddy_Root_Certificate_Authority_-_G2.pem
-Adding debian:HARICA_TLS_ECC_Root_CA_2021.pem
-Adding debian:HARICA_TLS_RSA_Root_CA_2021.pem
-Adding debian:Hellenic_Academic_and_Research_Institutions_ECC_RootCA_2015.pem
-Adding debian:Hellenic_Academic_and_Research_Institutions_RootCA_2015.pem
-Adding debian:HiPKI_Root_CA_-_G1.pem
-Adding debian:Hongkong_Post_Root_CA_3.pem
-Adding debian:ISRG_Root_X1.pem
-Adding debian:ISRG_Root_X2.pem
-Adding debian:IdenTrust_Commercial_Root_CA_1.pem
-Adding debian:IdenTrust_Public_Sector_Root_CA_1.pem
-Adding debian:Izenpe.com.pem
-Adding debian:Microsec_e-Szigno_Root_CA_2009.pem
-Adding debian:Microsoft_ECC_Root_Certificate_Authority_2017.pem
-Adding debian:Microsoft_RSA_Root_Certificate_Authority_2017.pem
-Adding debian:NAVER_Global_Root_Certification_Authority.pem
-Adding debian:NetLock_Arany_=Class_Gold=_Főtanúsítvány.pem
-Adding debian:OISTE_Server_Root_ECC_G1.pem
-Adding debian:OISTE_Server_Root_RSA_G1.pem
-Adding debian:OISTE_WISeKey_Global_Root_GB_CA.pem
-Adding debian:OISTE_WISeKey_Global_Root_GC_CA.pem
-Adding debian:QuoVadis_Root_CA_1_G3.pem
-Adding debian:QuoVadis_Root_CA_2_G3.pem
-Adding debian:QuoVadis_Root_CA_3_G3.pem
-Adding debian:SECOM_TLS_ECC_Root_CA_2024.pem
-Adding debian:SECOM_TLS_RSA_Root_CA_2024.pem
-Adding debian:SSL.com_EV_Root_Certification_Authority_ECC.pem
-Adding debian:SSL.com_EV_Root_Certification_Authority_RSA_R2.pem
-Adding debian:SSL.com_Root_Certification_Authority_ECC.pem
-Adding debian:SSL.com_Root_Certification_Authority_RSA.pem
-Adding debian:SSL.com_TLS_ECC_Root_CA_2022.pem
-Adding debian:SSL.com_TLS_RSA_Root_CA_2022.pem
-Adding debian:SZAFIR_ROOT_CA2.pem
-Adding debian:Sectigo_Public_Server_Authentication_Root_E46.pem
-Adding debian:Sectigo_Public_Server_Authentication_Root_R46.pem
-Adding debian:SecureSign_Root_CA14.pem
-Adding debian:SecureSign_Root_CA15.pem
-Adding debian:Security_Communication_ECC_RootCA1.pem
-Adding debian:Security_Communication_RootCA2.pem
-Adding debian:Starfield_Root_Certificate_Authority_-_G2.pem
-Adding debian:Starfield_Services_Root_Certificate_Authority_-_G2.pem
-Adding debian:SwissSign_RSA_TLS_Root_CA_2022_-_1.pem
-Adding debian:T-TeleSec_GlobalRoot_Class_2.pem
-Adding debian:T-TeleSec_GlobalRoot_Class_3.pem
-Adding debian:TUBITAK_Kamu_SM_SSL_Kok_Sertifikasi_-_Surum_1.pem
-Adding debian:TWCA_CYBER_Root_CA.pem
-Adding debian:TWCA_Global_Root_CA.pem
-Adding debian:TWCA_Root_Certification_Authority.pem
-Adding debian:Telekom_Security_TLS_ECC_Root_2020.pem
-Adding debian:Telekom_Security_TLS_RSA_Root_2023.pem
-Adding debian:Telia_EC_TLS_Root_CA_v3.pem
-Adding debian:Telia_RSA_TLS_Root_CA_v3.pem
-Adding debian:Telia_Root_CA_v2.pem
-Adding debian:TrustAsia_Global_Root_CA_G3.pem
-Adding debian:TrustAsia_Global_Root_CA_G4.pem
-Adding debian:TrustAsia_TLS_ECC_Root_CA.pem
-Adding debian:TrustAsia_TLS_RSA_Root_CA.pem
-Adding debian:TunTrust_Root_CA.pem
-Adding debian:UCA_Extended_Validation_Root.pem
-Adding debian:UCA_Global_G2_Root.pem
-Adding debian:USERTrust_ECC_Certification_Authority.pem
-Adding debian:USERTrust_RSA_Certification_Authority.pem
-Adding debian:certSIGN_Root_CA_G2.pem
-Adding debian:e-Szigno_Root_CA_2017.pem
-Adding debian:e-Szigno_TLS_Root_CA_2023.pem
-Adding debian:emSign_ECC_Root_CA_-_C3.pem
-Adding debian:emSign_Root_CA_-_C1.pem
-Adding debian:emSign_Root_CA_-_G1.pem
-Adding debian:vTrus_ECC_Root_CA.pem
-Adding debian:vTrus_Root_CA.pem
-done.
-Setting up openjdk-17-jdk-headless:amd64 (17.0.21.1+2-1~24.04.1) ...
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jar to provide /usr/bin/jar (jar) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jarsigner to provide /usr/bin/jarsigner (jarsigner) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javac to provide /usr/bin/javac (javac) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javadoc to provide /usr/bin/javadoc (javadoc) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/javap to provide /usr/bin/javap (javap) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jcmd to provide /usr/bin/jcmd (jcmd) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdb to provide /usr/bin/jdb (jdb) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdeprscan to provide /usr/bin/jdeprscan (jdeprscan) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jdeps to provide /usr/bin/jdeps (jdeps) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jfr to provide /usr/bin/jfr (jfr) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jimage to provide /usr/bin/jimage (jimage) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jinfo to provide /usr/bin/jinfo (jinfo) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jlink to provide /usr/bin/jlink (jlink) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jmap to provide /usr/bin/jmap (jmap) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jmod to provide /usr/bin/jmod (jmod) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jps to provide /usr/bin/jps (jps) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jrunscript to provide /usr/bin/jrunscript (jrunscript) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jshell to provide /usr/bin/jshell (jshell) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstack to provide /usr/bin/jstack (jstack) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstat to provide /usr/bin/jstat (jstat) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jstatd to provide /usr/bin/jstatd (jstatd) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/serialver to provide /usr/bin/serialver (serialver) in auto mode
-update-alternatives: using /usr/lib/jvm/java-17-openjdk-amd64/bin/jhsdb to provide /usr/bin/jhsdb (jhsdb) in auto mode
-JAVA_HOME = /usr/lib/jvm/java-17-openjdk-amd64
-Node = v24.22.2, npm = 11.19.1
-
-== Android SDK in /home/codespace/Android/Sdk
-  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
-                                 Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 52  146M   52 77.3M    0     0   163M      0 --:--:-- --:--:-- --:--:--  163M100  146M  100  146M    0     0   202M      0 --:--:-- --:--:-- --:--:--  202M
-Accepting licenses…
-Installing platform-tools, platforms;android-34, build-tools;34.0.0 (a few hundred MB)…
-Loading package information...                                                  Loading local repository...                                                     [                                       ] 3% Loading local repository...        [                                       ] 3% Fetch remote repository...         [=                                      ] 3% Fetch remote repository...         [=                                      ] 4% Fetch remote repository...         [=                                      ] 5% Fetch remote repository...         [==                                     ] 5% Fetch remote repository...         [==                                     ] 6% Fetch remote repository...         [==                                     ] 7% Fetch remote repository...         [==                                     ] 7% Computing updates...               [===                                    ] 8% Computing updates...               [===                                    ] 10% Computing updates...              [===                                    ] 10% Installing Android SDK Build-Tools[===                                    ] 10% Downloading build-tools_r34-linux.[====                                   ] 10% Downloading build-tools_r34-linux.[====                                   ] 11% Downloading build-tools_r34-linux.[====                                   ] 12% Downloading build-tools_r34-linux.[=====                                  ] 13% Downloading build-tools_r34-linux.[=====                                  ] 14% Downloading build-tools_r34-linux.[=====                                  ] 15% Downloading build-tools_r34-linux.[======                                 ] 15% Downloading build-tools_r34-linux.[======                                 ] 16% Downloading build-tools_r34-linux.[======                                 ] 17% Downloading build-tools_r34-linux.[=======                                ] 18% Downloading build-tools_r34-linux.[=======                                ] 18% Unzipping...                      [=======                                ] 18% Unzipping... android-14/NOTICE.txt[=======                                ] 18% Unzipping... android-14/aapt      [=======                                ] 18% Unzipping... android-14/aapt2     [=======                                ] 18% Unzipping... android-14/aarch64-li[=======                                ] 18% Unzipping... android-14/aidl      [=======                                ] 18% Unzipping... android-14/apksigner [=======                                ] 18% Unzipping... android-14/arm-linux-[=======                                ] 18% Unzipping... android-14/bcc_compat[=======                                ] 18% Unzipping... android-14/core-lambd[=======                                ] 18% Unzipping... android-14/d8        [=======                                ] 18% Unzipping... android-14/dexdump   [=======                                ] 18% Unzipping... android-14/i686-linux[=======                                ] 18% Unzipping... android-14/lld       [=======                                ] 18% Unzipping... android-14/llvm-rs-cc[=======                                ] 18% Unzipping... android-14/mipsel-lin[=======                                ] 18% Unzipping... android-14/runtime.pr[=======                                ] 18% Unzipping... android-14/source.pro[=======                                ] 18% Unzipping... android-14/split-sele[=======                                ] 18% Unzipping... android-14/x86_64-lin[=======                                ] 18% Unzipping... android-14/zipalign  [=======                                ] 18% Unzipping... android-14/lib/apksig[=======                                ] 19% Unzipping... android-14/lib/apksig[=======                                ] 19% Unzipping... android-14/lib/d8.jar[=======                                ] 20% Unzipping... android-14/lib/d8.jar[=======                                ] 20% Unzipping... android-14/lib64/libL[========                               ] 20% Unzipping... android-14/lib64/libL[========                               ] 21% Unzipping... android-14/lib64/libL[========                               ] 21% Unzipping... android-14/lib64/libb[========                               ] 21% Unzipping... android-14/lib64/libc[========                               ] 22% Unzipping... android-14/lib64/libc[========                               ] 22% Unzipping... android-14/lld-bin/ll[=========                              ] 23% Unzipping... android-14/lld-bin/ll[=========                              ] 24% Unzipping... android-14/lld-bin/ll[=========                              ] 24% Unzipping... android-14/renderscri[=========                              ] 25% Unzipping... android-14/renderscri[===============                        ] 40% Unzipping... android-14/renderscri[===============                        ] 40% Installing Android SDK Platform 34[===============                        ] 40% Downloading platform-34-ext7_r03.z[================                       ] 40% Downloading platform-34-ext7_r03.z[================                       ] 41% Downloading platform-34-ext7_r03.z[================                       ] 42% Downloading platform-34-ext7_r03.z[=================                      ] 43% Downloading platform-34-ext7_r03.z[=================                      ] 44% Downloading platform-34-ext7_r03.z[=================                      ] 45% Downloading platform-34-ext7_r03.z[==================                     ] 45% Downloading platform-34-ext7_r03.z[==================                     ] 46% Downloading platform-34-ext7_r03.z[==================                     ] 47% Downloading platform-34-ext7_r03.z[==================                     ] 48% Downloading platform-34-ext7_r03.z[==================                     ] 48% Unzipping... android-14/renderscri[==================                     ] 48% Unzipping... android-34/          [==================                     ] 48% Unzipping... android-34/android.ja[===================                    ] 48% Unzipping... android-34/android.ja[===================                    ] 49% Unzipping... android-34/android.ja[===================                    ] 50% Unzipping... android-34/android.ja[====================                   ] 50% Unzipping... android-34/android.ja[====================                   ] 50% Unzipping... android-34/optional/ [====================                   ] 50% Unzipping... android-34/optional/a[====================                   ] 50% Unzipping... android-34/optional/l[====================                   ] 50% Unzipping... android-34/optional/o[====================                   ] 50% Unzipping... android-34/optional/a[====================                   ] 50% Unzipping... android-34/optional/o[====================                   ] 50% Unzipping... android-34/templates/[====================                   ] 50% Unzipping... android-34/core-for-s[====================                   ] 51% Unzipping... android-34/core-for-s[====================                   ] 51% Unzipping... android-34/build.prop[====================                   ] 51% Unzipping... android-34/android-st[====================                   ] 51% Unzipping... android-34/uiautomato[====================                   ] 51% Unzipping... android-34/source.pro[====================                   ] 51% Unzipping... android-34/data/     [====================                   ] 51% Unzipping... android-34/data/servi[====================                   ] 51% Unzipping... android-34/data/NOTIC[====================                   ] 51% Unzipping... android-34/data/widge[====================                   ] 51% Unzipping... android-34/data/broad[====================                   ] 51% Unzipping... android-34/data/api-v[====================                   ] 52% Unzipping... android-34/data/api-v[====================                   ] 52% Unzipping... android-34/data/featu[====================                   ] 52% Unzipping... android-34/data/annot[====================                   ] 52% Unzipping... android-34/data/res/ [====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/l[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/m[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/a[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/d[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/x[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/l[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/l[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/x[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/a[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/c[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/d[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/t[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/x[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/l[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/r[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/d[====================                   ] 52% Unzipping... android-34/data/res/v[====================                   ] 52% Unzipping... android-34/data/res/d[====================                   ] 52% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/m[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/c[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/c[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/m[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/r[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/i[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/m[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 53% Unzipping... android-34/data/res/v[=====================                  ] 53% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/x[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/a[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/m[=====================                  ] 54% Unzipping... android-34/data/res/x[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/a[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/i[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/m[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/c[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/m[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/m[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/l[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/r[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/res/d[=====================                  ] 54% Unzipping... android-34/data/res/v[=====================                  ] 54% Unzipping... android-34/data/categ[=====================                  ] 54% Unzipping... android-34/data/activ[=====================                  ] 55% Unzipping... android-34/data/activ[=====================                  ] 55% Unzipping... android-34/sdk.proper[=====================                  ] 55% Unzipping... android-34/skins/    [=====================                  ] 55% Unzipping... android-34/skins/WXGA[=====================                  ] 55% Unzipping... android-34/skins/WQVG[=====================                  ] 55% Unzipping... android-34/skins/NOTI[=====================                  ] 55% Unzipping... android-34/skins/HVGA[=====================                  ] 55% Unzipping... android-34/skins/WVGA[=====================                  ] 55% Unzipping... android-34/skins/WQVG[=====================                  ] 55% Unzipping... android-34/skins/WVGA[=====================                  ] 55% Unzipping... android-34/skins/QVGA[=====================                  ] 55% Unzipping... android-34/skins/WXGA[=====================                  ] 55% Unzipping... android-34/skins/WSVG[=====================                  ] 55% Unzipping... android-34/skins/WXGA[=====================                  ] 55% Unzipping... android-34/framework.[===========================            ] 70% Unzipping... android-34/framework.[===========================            ] 70% Installing Android SDK Platform-To[===========================            ] 70% Downloading platform-tools_r37.0.3[============================           ] 70% Downloading platform-tools_r37.0.3[============================           ] 71% Downloading platform-tools_r37.0.3[============================           ] 72% Downloading platform-tools_r37.0.3[=============================          ] 73% Downloading platform-tools_r37.0.3[=============================          ] 74% Downloading platform-tools_r37.0.3[=============================          ] 75% Downloading platform-tools_r37.0.3[==============================         ] 75% Downloading platform-tools_r37.0.3[==============================         ] 76% Downloading platform-tools_r37.0.3[==============================         ] 77% Downloading platform-tools_r37.0.3[==============================         ] 77% Unzipping... android-34/framework.[==============================         ] 77% Unzipping... platform-tools/NOTICE[===============================        ] 78% Unzipping... platform-tools/NOTICE[===============================        ] 78% Unzipping... platform-tools/adb   [===============================        ] 79% Unzipping... platform-tools/adb   [===============================        ] 80% Unzipping... platform-tools/adb   [================================       ] 80% Unzipping... platform-tools/adb   [================================       ] 81% Unzipping... platform-tools/adb   [================================       ] 81% Unzipping... platform-tools/etc1to[================================       ] 82% Unzipping... platform-tools/etc1to[================================       ] 82% Unzipping... platform-tools/fastbo[=================================      ] 83% Unzipping... platform-tools/fastbo[=================================      ] 83% Unzipping... platform-tools/hprof-[=================================      ] 83% Unzipping... platform-tools/lib64/[=================================      ] 83% Unzipping... platform-tools/make_f[=================================      ] 83% Unzipping... platform-tools/mke2fs[=================================      ] 84% Unzipping... platform-tools/mke2fs[=================================      ] 84% Unzipping... platform-tools/source[=================================      ] 84% Unzipping... platform-tools/sqlite[=================================      ] 85% Unzipping... platform-tools/sqlite[=======================================] 100% Unzipping... platform-tools/sqlit
-
-
-== Writing /home/codespace/.aura-music/env.sh
-done. To use these tools in your own shell:  source /home/codespace/.aura-music/env.sh
-
-Next:  ./build-apk.sh
-  JDK 17 | Node v24.22.2 | SDK /home/codespace/Android/Sdk | build-tools 34.0.0
-
-[2/9] Nothing to test here (APK-only kit)
-
-[3/9] Preparing the Capacitor project in build/app
-  www/index.html = 688290 bytes
-
-[4/9] npm install + Capacitor Android platform
-
-added 100 packages in 13s
-npm notice
-npm notice New major version of npm available! 11.19.1 -> 12.2.3
-npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
-npm notice To update run: npm install -g npm@12.2.3
-npm notice
-✔ Adding native android project in android in 72.15ms
-✔ add in 73.33ms
-✔ Copying web assets from www to android/app/src/main/assets/public in 3.62ms
-✔ Creating capacitor.config.json in android/app/src/main/assets in 503.51μs
-✔ copy android in 15.66ms
-✔ Updating Android plugins in 3.69ms
-[info] Found 1 Capacitor plugin for android:
-       @capacitor/app@6.0.3
-✔ update android in 37.78ms
-✔ Syncing Gradle in 299.58μs
-[success] android platform added!
-Follow the Developer Workflow guide to get building:
-https://capacitorjs.com/docs/basics/workflow
-
-[5/9] Installing the Kotlin library engine + plugin (install.sh)
-Aura library installer
-  project root      : /workspaces/Th/build/app
-  android folder    : android
-  MainActivity      : android/app/src/main/java/org/yo/music/MainActivity.java   (package org.yo.music)
-  old plugin        : none
-  new code package  : org.yo.music.library
-  namespace / appId : org.yo.music / org.yo.music
-  Capacitor         : 6.2.4
-  minSdk/target/cmp : 22 / 34 / 34    AGP: 8.2.1
-  Kotlin plugin     : absent (Java-only project)    Gradle DSL: Groovy
-  webDir            : www (capacitor.config.json)
-
-Changed files (26):
-  android/app/src/main/java/org/yo/music/library/ArtCache.kt  (created)
-  android/app/src/main/java/org/yo/music/library/ArtStore.kt  (created)
-  android/app/src/main/java/org/yo/music/library/DbStore.kt  (created)
-  android/app/src/main/java/org/yo/music/library/FolderFilter.kt  (created)
-  android/app/src/main/java/org/yo/music/library/Ids.kt  (created)
-  android/app/src/main/java/org/yo/music/library/Json.kt  (created)
-  android/app/src/main/java/org/yo/music/library/LibraryEngine.kt  (created)
-  android/app/src/main/java/org/yo/music/library/LocalMusicPlugin.kt  (created)
-  android/app/src/main/java/org/yo/music/library/Lrc.kt  (created)
-  android/app/src/main/java/org/yo/music/library/MediaNotifService.kt  (created)
-  android/app/src/main/java/org/yo/music/library/MediaStoreReader.kt  (created)
-  android/app/src/main/java/org/yo/music/library/MetaStore.kt  (created)
-  android/app/src/main/java/org/yo/music/library/Models.kt  (created)
-  android/app/src/main/java/org/yo/music/library/Norm.kt  (created)
-  android/app/src/main/java/org/yo/music/library/PhoneSource.kt  (created)
-  android/app/src/main/java/org/yo/music/library/SafImporter.kt  (created)
-  android/app/src/main/java/org/yo/music/library/ScanDiff.kt  (created)
-  android/app/src/main/java/org/yo/music/library/SystemControls.kt  (created)
-  android/app/src/main/java/org/yo/music/library/TagReader.kt  (created)
-  android/app/src/main/java/org/yo/music/library/TagWriter.kt  (created)
-  android/app/src/main/java/org/yo/music/library/TrackStore.kt  (created)
-  android/app/src/main/java/org/yo/music/library/UserStore.kt  (created)
-  android/app/src/main/java/org/yo/music/MainActivity.java  (changed)
-  android/app/src/main/AndroidManifest.xml  (changed)
-  android/build.gradle  (changed)
-  android/app/build.gradle  (changed)
-Already up to date (2): www/index.html android/app/src/main/assets/public/index.html 
-NOTE: Gradle: added Kotlin 1.9.24 plugin (jvmTarget 17). Check the versions fit your AGP (8.2.1) / Gradle
-Backup of every changed file + REPORT.txt: aura-install-backup-20261128-061141   (undo: bash install.sh "/workspaces/Th/build/app" --rollback "aura-install-backup-20261128-061141")
-
-Next: npx cap sync android   then build in Android Studio (Gradle sync). Then the device checks in docs/ABOUT.md.
-
-[6/9] App icon + Gradle settings
-  app icon installed (linux/app-template/icons)
-  app name: yo
-  (no notification icons found: the notification falls back to Android's built-in ones)
-  status-bar icon ic_stat_yo installed from the logo
-  local.properties + gradle.properties written
-
-[7/9] Copying the web app into the Android project (cap sync)
-✔ Copying web assets from www to android/app/src/main/assets/public in 6.49ms
-✔ Creating capacitor.config.json in android/app/src/main/assets in 816.92μs
-✔ copy android in 14.73ms
-✔ Updating Android plugins in 1.42ms
-[info] Found 1 Capacitor plugin for android:
-       @capacitor/app@6.0.3
-✔ update android in 42.28ms
-[info] Sync finished in 0.075s
-
-[8/9] Gradle build (debug). The first run downloads Gradle + Android libraries and can take 5-15 minutes
-Starting a Gradle Daemon (subsequent builds will be faster)
-
-> Configure project :app
-WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
-
-> Configure project :capacitor-cordova-android-plugins
-WARNING: Using flatDir should be avoided because it doesn't support any meta-data formats.
-
-> Task :app:preBuild UP-TO-DATE
-> Task :app:preDebugBuild UP-TO-DATE
-> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
-> Task :app:checkKotlinGradlePluginConfigurationErrors
-> Task :capacitor-android:preBuild UP-TO-DATE
-> Task :capacitor-android:preDebugBuild UP-TO-DATE
-> Task :capacitor-app:preBuild UP-TO-DATE
-> Task :capacitor-app:preDebugBuild UP-TO-DATE
-> Task :capacitor-app:writeDebugAarMetadata
-> Task :capacitor-android:writeDebugAarMetadata
-> Task :capacitor-cordova-android-plugins:preBuild UP-TO-DATE
-> Task :capacitor-cordova-android-plugins:preDebugBuild UP-TO-DATE
-> Task :capacitor-cordova-android-plugins:writeDebugAarMetadata
-> Task :app:generateDebugResValues
-> Task :capacitor-android:generateDebugResValues
-> Task :capacitor-android:generateDebugResources
-> Task :app:checkDebugAarMetadata
-> Task :capacitor-android:packageDebugResources
-> Task :capacitor-app:generateDebugResValues
-> Task :capacitor-app:generateDebugResources
-> Task :capacitor-app:packageDebugResources
-> Task :capacitor-cordova-android-plugins:generateDebugResValues
-> Task :capacitor-cordova-android-plugins:generateDebugResources
-> Task :capacitor-cordova-android-plugins:packageDebugResources
-> Task :app:mapDebugSourceSetPaths
-> Task :app:generateDebugResources
-> Task :app:packageDebugResources
-> Task :app:parseDebugLocalResources
-> Task :app:createDebugCompatibleScreenManifests
-> Task :app:extractDeepLinksDebug
-> Task :app:mergeDebugResources
-> Task :capacitor-android:extractDeepLinksDebug
-> Task :capacitor-app:extractDeepLinksDebug
-> Task :capacitor-android:processDebugManifest
-> Task :capacitor-app:processDebugManifest
-> Task :capacitor-cordova-android-plugins:extractDeepLinksDebug
-> Task :capacitor-cordova-android-plugins:processDebugManifest
-> Task :capacitor-android:compileDebugLibraryResources
-> Task :app:processDebugMainManifest
-> Task :app:processDebugManifest
-> Task :app:processDebugManifestForPackage
-> Task :capacitor-app:compileDebugLibraryResources
-> Task :capacitor-android:parseDebugLocalResources
-> Task :capacitor-app:parseDebugLocalResources
-> Task :capacitor-app:generateDebugRFile
-> Task :capacitor-android:generateDebugRFile
-> Task :capacitor-cordova-android-plugins:compileDebugLibraryResources
-> Task :capacitor-cordova-android-plugins:parseDebugLocalResources
-> Task :capacitor-android:javaPreCompileDebug
-> Task :capacitor-cordova-android-plugins:generateDebugRFile
-
-> Task :capacitor-android:compileDebugJavaWithJavac
-Note: Some input files use unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-
-> Task :capacitor-android:bundleLibCompileToJarDebug
-> Task :capacitor-app:javaPreCompileDebug
-> Task :capacitor-app:compileDebugJavaWithJavac
-> Task :capacitor-app:bundleLibCompileToJarDebug
-> Task :capacitor-cordova-android-plugins:javaPreCompileDebug
-> Task :capacitor-cordova-android-plugins:compileDebugJavaWithJavac NO-SOURCE
-> Task :app:processDebugResources
-> Task :capacitor-cordova-android-plugins:bundleLibCompileToJarDebug
-> Task :app:javaPreCompileDebug
-> Task :app:mergeDebugShaders
-> Task :app:compileDebugShaders NO-SOURCE
-> Task :app:generateDebugAssets UP-TO-DATE
-> Task :capacitor-android:mergeDebugShaders
-> Task :capacitor-android:compileDebugShaders NO-SOURCE
-> Task :capacitor-android:generateDebugAssets UP-TO-DATE
-> Task :capacitor-android:packageDebugAssets
-> Task :capacitor-app:mergeDebugShaders
-> Task :capacitor-app:compileDebugShaders NO-SOURCE
-> Task :capacitor-app:generateDebugAssets UP-TO-DATE
-> Task :capacitor-app:packageDebugAssets
-> Task :capacitor-cordova-android-plugins:mergeDebugShaders
-> Task :capacitor-cordova-android-plugins:compileDebugShaders NO-SOURCE
-> Task :capacitor-cordova-android-plugins:generateDebugAssets UP-TO-DATE
-> Task :capacitor-cordova-android-plugins:packageDebugAssets
-> Task :app:mergeDebugAssets
-> Task :app:compressDebugAssets
-> Task :capacitor-app:bundleLibRuntimeToJarDebug
-> Task :capacitor-android:bundleLibRuntimeToJarDebug
-> Task :capacitor-cordova-android-plugins:bundleLibRuntimeToJarDebug
-> Task :app:desugarDebugFileDependencies
-> Task :capacitor-android:processDebugJavaRes NO-SOURCE
-> Task :capacitor-app:processDebugJavaRes NO-SOURCE
-> Task :capacitor-cordova-android-plugins:processDebugJavaRes NO-SOURCE
-> Task :app:checkDebugDuplicateClasses
-> Task :app:compileDebugKotlin
-> Task :app:mergeExtDexDebug
-
-> Task :app:compileDebugKotlin
-w: file:///workspaces/Th/build/app/android/app/src/main/java/org/yo/music/library/LocalMusicPlugin.kt:191:27 'hasOption(String!): Boolean' is deprecated. Deprecated in Java
-w: file:///workspaces/Th/build/app/android/app/src/main/java/org/yo/music/library/LocalMusicPlugin.kt:867:22 Parameter 'call' is never used
-w: file:///workspaces/Th/build/app/android/app/src/main/java/org/yo/music/library/LocalMusicPlugin.kt:983:21 Parameter 'call' is never used
-w: file:///workspaces/Th/build/app/android/app/src/main/java/org/yo/music/library/UserStore.kt:74:15 No cast needed
-
-> Task :app:compileDebugJavaWithJavac
-> Task :app:dexBuilderDebug
-> Task :app:mergeDebugGlobalSynthetics
-> Task :app:processDebugJavaRes
-> Task :app:mergeLibDexDebug
-> Task :app:mergeProjectDexDebug
-> Task :app:mergeDebugJniLibFolders
-> Task :capacitor-android:mergeDebugJniLibFolders
-> Task :capacitor-android:mergeDebugNativeLibs NO-SOURCE
-> Task :capacitor-android:copyDebugJniLibsProjectOnly
-> Task :capacitor-app:mergeDebugJniLibFolders
-> Task :capacitor-app:mergeDebugNativeLibs NO-SOURCE
-> Task :capacitor-app:copyDebugJniLibsProjectOnly
-> Task :capacitor-cordova-android-plugins:mergeDebugJniLibFolders
-> Task :capacitor-cordova-android-plugins:mergeDebugNativeLibs NO-SOURCE
-> Task :capacitor-cordova-android-plugins:copyDebugJniLibsProjectOnly
-> Task :app:mergeDebugNativeLibs NO-SOURCE
-> Task :app:stripDebugDebugSymbols NO-SOURCE
-> Task :app:mergeDebugJavaResource
-> Task :app:validateSigningDebug
-> Task :app:writeDebugAppMetadata
-> Task :app:writeDebugSigningConfigVersions
-> Task :app:packageDebug
-> Task :app:createDebugApkListingFileRedirect
-> Task :app:assembleDebug
-
-BUILD SUCCESSFUL in 4m 4s
-81 actionable tasks: 81 executed
-
-[9/9] Checking the APK
-  file    : /workspaces/Th/dist/yo-1.0.0-debug.apk (4.1M)
-  sha256  : 59d2f026b742a01558fa7c54983b42807d8d3e8f7d370db177202d13677c3125
-  package: name='org.yo.music' versionCode='1' versionName='1.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
-  sdkVersion:'22'
-  targetSdkVersion:'34'
-  uses-permission: name='android.permission.READ_MEDIA_AUDIO'
-  uses-permission: name='android.permission.READ_EXTERNAL_STORAGE' maxSdkVersion='32'
-  OK      : the Kotlin LocalMusicPlugin is inside the APK
-  OK      : web app (index.html) is inside the APK
-  OK      : data goes to Android/data/org.yo.music/files
-
-DONE.  APK: /workspaces/Th/dist/yo-1.0.0-debug.apk
-Put it on the phone: adb install -r '/workspaces/Th/dist/yo-1.0.0-debug.apk'   (or copy the file to the phone and open it).
-Then follow the first-run checklist in docs/ABOUT.md. If anything fails, send build/build.log.

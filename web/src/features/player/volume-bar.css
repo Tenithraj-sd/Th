@@ -1,7 +1,0 @@
-/* step 89: volume bar = a plain progress bar in #637859, no orange glow / pulse ring */
-:root, .phone { --vol: #637859; }
-.progress-bar.vol-mode { background: var(--surface-3) !important; box-shadow: none !important; }
-.progress-bar.vol-mode .progress-fill { background: #637859 !important; box-shadow: none !important; animation: none !important; }
-.progress-bar.vol-mode .progress-thumb { background: #637859 !important; box-shadow: none !important; }
-.progress-bar.pulse .progress-fill { animation: none !important; box-shadow: none !important; }
-.round-toggle.active-vol, .controls button.round-toggle.active-vol { box-shadow: none !important; border-color: #637859; }
