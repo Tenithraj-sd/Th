@@ -8,6 +8,10 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."
 FLUTTER_DIR="${FLUTTER_DIR:-$HOME/flutter-sdk}"
+
+# one run at a time (two parallel flutter commands corrupt each other's build folder)
+exec 9>"/tmp/offline_player_cs.lock"
+flock -n 9 || { printf "\n!! Another cs.sh run is already active - wait for it to finish.\n"; exit 1; }
 export PATH="$FLUTTER_DIR/bin:$PATH"
 
 say()  { printf '\n\033[1;36m>> %s\033[0m\n' "$*"; }

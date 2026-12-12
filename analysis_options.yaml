@@ -1,6 +1,3 @@
-analyzer:
-  exclude:
-    - build/**
 include: package:flutter_lints/flutter.yaml
 linter:
   rules:
@@ -15,3 +12,9 @@ linter:
     non_constant_identifier_names: false
     unnecessary_brace_in_string_interps: false
     prefer_interpolation_to_compose_strings: false
+
+analyzer:
+  errors:
+    deprecated_member_use: ignore
+  exclude:
+    - build/**
