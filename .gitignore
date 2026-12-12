@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+build/
+dist/
+.flutter-plugins
+.flutter-plugins-dependencies
+windows/flutter/ephemeral/
+pubspec.lock
+*.iml
+.idea/
+.vscode/
