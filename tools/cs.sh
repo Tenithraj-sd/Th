@@ -81,7 +81,7 @@ build() {
   say "Building on GitHub's Windows runner (about 8-15 minutes)"
   if ! gh run watch "$id" --exit-status --interval 15; then
     say "Build FAILED. Last lines of the failing step:"
-    gh run view "$id" --log-failed 2>/dev/null | tail -60
+    gh run view "$id" --log-failed 2>/dev/null | sed 's/^[^\t]*\t[^\t]*\t[0-9TZ:.-]* //' | tail -90
     fail "Fix the error above, then run:  bash tools/cs.sh build"
   fi
   fetch "$id"

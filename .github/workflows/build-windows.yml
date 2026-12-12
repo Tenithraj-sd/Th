@@ -50,6 +50,10 @@ jobs:
         shell: pwsh
         run: ./tools/package_windows.ps1
 
+      - name: Launch-test the portable zip and the installed exe
+        shell: pwsh
+        run: ./tools/smoke_test.ps1
+
       - uses: actions/upload-artifact@v4
         with:
           name: OfflinePlayer-Windows

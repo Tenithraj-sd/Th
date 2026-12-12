@@ -19,13 +19,17 @@ class SingleInstance {
         final s = await Socket.connect(InternetAddress.loopbackIPv4, port, timeout: const Duration(seconds: 2));
         s.writeln(jsonEncode(files));
         await s.flush();
-        await s.close();
-        return false;
+        // the running window answers "ok"; a frozen / stale process never does -> then we just start normally
+        final reply = await s.cast<List<int>>().transform(utf8.decoder).join().timeout(const Duration(milliseconds: 1500), onTimeout: () => '');
+        s.destroy();
+        return !reply.contains('ok');
       } catch (_) {
         return true; // port taken by something else: just run
       }
     }
     _server!.listen((sock) {
+      sock.writeln('ok');
+      sock.flush().then((_) => sock.close(), onError: (_) {});
       sock.cast<List<int>>().transform(utf8.decoder).transform(const LineSplitter()).listen((line) async {
         List<String> f = [];
         try {
